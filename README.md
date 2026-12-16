@@ -35,6 +35,7 @@
 | Репозиторий | Описание |
 |---|---|
 | [yandex music tui](https://github.com/Manglobite/tui.yandex-music) | tui интерфейс для экономичного прослушивания музыки |
+| [relay](https://github.com/Manglobite/relay) | сервис маршрутизации трафика по маршрутам |
 
 
 ## Исследования инференса
